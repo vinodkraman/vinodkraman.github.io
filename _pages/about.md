@@ -362,6 +362,15 @@ My research interests lie in the <strong>foundations of machine learning</strong
 
 <div class="vr-year"><span class="vr-year-label">2026</span><span class="vr-year-line"></span></div>
 <ul class="vr-papers">
+ <li class="vr-paper">
+  <span class="vr-num">26</span>
+  <div>
+    <span class="vr-title">Optimal Stopping vs Best-of-N for Inference Time Optimization</span>
+    <span class="vr-authors">with <a href="https://yhkalayci.github.io">Yusuf Kalayci</a>, <a href="https://viterbi-web.usc.edu/~shaddin/">Shaddin Dughmi</a></span>
+    <span class="vr-venue">MATH4AI Workshop at AAAI, 2027</span>
+    <div class="vr-tags"><a href="https://arxiv.org/abs/2510.01394" class="tag tag-pdf">PDF</a></div>
+  </div>
+</li>
 <li class="vr-paper">
     <span class="vr-num">25</span>
     <div>
@@ -628,21 +637,12 @@ My research interests lie in the <strong>foundations of machine learning</strong
 
 <ul class="vr-papers">
   <li class="vr-paper">
-    <span class="vr-num">P5</span>
+    <span class="vr-num">P4</span>
     <div>
       <span class="vr-title">No-regret Language Generation</span>
       <span class="vr-authors">with <a href="https://jiaxun-li.github.io">Jiaxun Li</a>, <a href="https://www.ambujtewari.com">Ambuj Tewari</a></span>
       <span class="vr-venue">Preprint, 2026</span>
       <div class="vr-tags"><a href="https://arxiv.org/abs/2610.23641" class="tag tag-pdf">PDF</a></div>
-    </div>
-  </li>
-  <li class="vr-paper">
-    <span class="vr-num">P4</span>
-    <div>
-      <span class="vr-title">Optimal Stopping vs Best-of-N for Inference Time Optimization</span>
-      <span class="vr-authors">with <a href="https://yhkalayci.github.io">Yusuf Kalayci</a>, <a href="https://viterbi-web.usc.edu/~shaddin/">Shaddin Dughmi</a></span>
-      <span class="vr-venue">Preprint, 2026</span>
-      <div class="vr-tags"><a href="https://arxiv.org/abs/2510.01394" class="tag tag-pdf">PDF</a></div>
     </div>
   </li>
   <li class="vr-paper">
