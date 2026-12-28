@@ -360,7 +360,7 @@ My research interests lie in the <strong>foundations of machine learning</strong
   <div class="vr-section-line"></div>
 </div>
 
-<div class="vr-year"><span class="vr-year-label">2026</span><span class="vr-year-line"></span></div>
+<div class="vr-year"><span class="vr-year-label">2027</span><span class="vr-year-line"></span></div>
 <ul class="vr-papers">
  <li class="vr-paper">
   <span class="vr-num">26</span>
@@ -371,6 +371,10 @@ My research interests lie in the <strong>foundations of machine learning</strong
     <div class="vr-tags"><a href="https://arxiv.org/abs/2510.01394" class="tag tag-pdf">PDF</a></div>
   </div>
 </li>
+</ul>
+
+<div class="vr-year"><span class="vr-year-label">2026</span><span class="vr-year-line"></span></div>
+<ul class="vr-papers">
 <li class="vr-paper">
     <span class="vr-num">25</span>
     <div>
